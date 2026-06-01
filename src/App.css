@@ -1,0 +1,63 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear;
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.movies-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(1, 1fr);
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.movie-card {
+  background: rgba(255,255,255,0.06);
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.movie-card-link { text-decoration: none; color: inherit; display: block; }
+.movie-card:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.4); }
+.movie-card h3 { margin: 0 0 .25rem 0; }
+.movie-card .tagline { font-size: 0.9rem; color: #bbb; margin: .25rem 0; }
+.movie-card .rating { font-weight: bold; }
+
+@media (min-width: 600px) {
+  .movies-grid { grid-template-columns: repeat(2, 1fr); max-width: 1000px; margin: 0 auto; }
+}
+
+@media (min-width: 1000px) {
+  .movies-grid { grid-template-columns: repeat(4, 1fr); }
+}
